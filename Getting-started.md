@@ -8,7 +8,7 @@ Otherwise, a precompiled installer can be obtained here:  [[http://demo.pelicanm
 
 ## Creating your first 3D globe powered webpage
 
-**NOTE:** The _examples_ folder contains several examples demonstrating key features.  The much of the following code it taken from the included examples.
+**NOTE:** The _examples_ folder contains several examples demonstrating key features.  Much of the following code it taken from the included examples.
 
 ### Step 1: loading a map 
 

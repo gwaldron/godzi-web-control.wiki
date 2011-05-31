@@ -78,4 +78,4 @@ To set the date and time represented by the sky and it's light, use the followin
 
     map.setSkyDateTime(year, month, day, time);
 
-where year, month, and date are integers, and time is a floating point number representing a UTC time.
+where _year_, _month_, and _date_ are integers, and _time_ is a floating point number representing a UTC time.

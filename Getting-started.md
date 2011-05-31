@@ -14,7 +14,7 @@ Otherwise, a precompiled installer can be obtained here:  [[http://demo.pelicanm
 
 The following code snippet demonstrates the necessary steps to initialize the map control on a page:
 
-'
+{{{
 <html>
 <head>
 
@@ -56,7 +56,7 @@ function initialize()
 
 </body>
 </html>
-'
+}}}
 
 ### Step 2: loading a map 
 

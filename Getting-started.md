@@ -14,49 +14,47 @@ Otherwise, a precompiled installer can be obtained here:  [[http://demo.pelicanm
 
 The following code snippet demonstrates the necessary steps to initialize the map control on a page:
 
-{{{
-<html>
-<head>
-
-<style type="text/css">
-#map_div     
-{ 
-  width:100%;
-  height:100%;
-}
-</style>
-
-<script src="../api/jquery-1.5.2.min.js" type="text/javascript"></script>
-<script src="../api/jquery.json-2.2.min.js" type="text/javascript"></script>
-<script src="../api/PluginManagement.js" type="text/javascript"></script>
-<script src="../api/BrowserDetect.js" type = "text/javascript"></script>
-<script src="../api/Common.js" type="text/javascript"> </script>
-<script src="../api/Color.js" type="text/javascript"> </script>
-<script src="../api/Location.js" type="text/javascript"></script>
-<script src="../api/Orientation.js" type="text/javascript"></script>
-<script src="../api/Scale.js" type="text/javascript"></script>
-<script src="../api/Map.js" type="text/javascript"> </script>
-
-<script type="text/javascript">
-function initialize()
-{
-  map = new Map('mapcontrol');
-}
-</script>
-
-</head>
-
-<body onload="initialize()">
-
-<div id="map_div">
-  <script type="text/javascript">
-    Map.embed("map_div", "mapcontrol", "application/godzi", "CLSID:5F41CFDD-D29D-4CA8-B37D-6F64F28E12EA");
-  </script>
-</div>
-
-</body>
-</html>
-}}}
+    <html>
+    <head>
+    
+    <style type="text/css">
+    #map_div     
+    { 
+      width:100%;
+      height:100%;
+    }
+    </style>
+    
+    <script src="../api/jquery-1.5.2.min.js" type="text/javascript"></script>
+    <script src="../api/jquery.json-2.2.min.js" type="text/javascript"></script>
+    <script src="../api/PluginManagement.js" type="text/javascript"></script>
+    <script src="../api/BrowserDetect.js" type = "text/javascript"></script>
+    <script src="../api/Common.js" type="text/javascript"> </script>
+    <script src="../api/Color.js" type="text/javascript"> </script>
+    <script src="../api/Location.js" type="text/javascript"></script>
+    <script src="../api/Orientation.js" type="text/javascript"></script>
+    <script src="../api/Scale.js" type="text/javascript"></script>
+    <script src="../api/Map.js" type="text/javascript"> </script>
+    
+    <script type="text/javascript">
+    function initialize()
+    {
+      map = new Map('mapcontrol');
+    }
+    </script>
+    
+    </head>
+    
+    <body onload="initialize()">
+    
+    <div id="map_div">
+      <script type="text/javascript">
+        Map.embed("map_div", "mapcontrol", "application/godzi", "CLSID:5F41CFDD-D29D-4CA8-B37D-6F64F28E12EA");
+      </script>
+    </div>
+    
+    </body>
+    </html>
 
 ### Step 2: loading a map 
 

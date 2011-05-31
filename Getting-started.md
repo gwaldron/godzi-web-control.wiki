@@ -61,6 +61,3 @@ function initialize()
 ### Step 2: loading a map 
 
 The plugin is built on the osgEarth toolkit, so osgEarth's .earth file format is used for creating your base map.  For a primer on creating a .earth file see: [[http://osgearth.org/wiki/CreatingMaps]].  Loading a map is simple
-`
-
-`

@@ -56,6 +56,10 @@ The following code snippet demonstrates the necessary steps to initialize the ma
     </body>
     </html>
 
+At this point you should have an empty (solid black) map control.  We haven't loaded a map yet, so nothing should be displayed.  In the example above we used styles to set the control div's width and height to 100%.  This can be styled however is needed for your page.  Also, the map control's background color can be changed with the following javascript call:
+
+    map.setBackColor(new Color(0.0, 0.1, 0.4, 1.0));
+
 ### Step 2: loading a map 
 
 The plugin is built on the osgEarth toolkit, so osgEarth's .earth file format is used for creating your base map.  For a primer on creating a .earth file see: [[http://osgearth.org/wiki/CreatingMaps]].  Loading a map is simple

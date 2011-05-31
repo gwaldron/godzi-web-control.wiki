@@ -67,3 +67,15 @@ The plugin is built on the osgEarth toolkit, so osgEarth's .earth file format is
 Loading a map is simple, and is accomplished with the following line of javascript code:
 
     map.setMapFile("http://live.pelicanmapping.com/readymap/maps/public/Landsat.earth");
+
+### Step 3: displaying the sky
+
+Adding the sky to your scene is optional, but the effect is nice.  To add the sky, simply add the following javascript line to your initialization function after you have loaded a map:
+
+    map.showSky();
+
+To set the date and time represented by the sky and it's light, use the following javascript call:
+
+    map.setSkyDateTime(year, month, day, time);
+
+where year, month, and date are integers, and time is a floating point number representing a UTC time.
